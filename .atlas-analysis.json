@@ -1,0 +1,217 @@
+{
+  "projectType": "saas",
+  "projectName": "AutoGPT",
+  "projectDescription": "Build, deploy, and manage continuous AI agents that automate complex workflows",
+  "theme": "aspen",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Platform",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "platform/introduction",
+              "platform/getting-started",
+              "platform/quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "platform/concepts/agents",
+              "platform/concepts/workflows",
+              "platform/concepts/blocks",
+              "platform/concepts/integrations",
+              "platform/concepts/marketplace"
+            ]
+          },
+          {
+            "group": "Building Agents",
+            "pages": [
+              "platform/building/create-agent",
+              "platform/building/workflow-editor",
+              "platform/building/connecting-blocks",
+              "platform/building/testing-agents",
+              "platform/building/deploying-agents"
+            ]
+          },
+          {
+            "group": "Blocks & Integrations",
+            "pages": [
+              "platform/blocks/overview",
+              "platform/blocks/available-blocks",
+              "platform/blocks/ai-blocks",
+              "platform/blocks/data-blocks",
+              "platform/blocks/integration-blocks"
+            ]
+          },
+          {
+            "group": "Marketplace",
+            "pages": [
+              "platform/marketplace/overview",
+              "platform/marketplace/using-templates",
+              "platform/marketplace/publishing-agents"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "platform/self-hosting/installation",
+              "platform/self-hosting/configuration",
+              "platform/self-hosting/docker-setup",
+              "platform/self-hosting/environment-variables",
+              "platform/self-hosting/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "development/overview",
+              "development/setup",
+              "development/architecture"
+            ]
+          },
+          {
+            "group": "Building Blocks",
+            "pages": [
+              "development/blocks/creating-blocks",
+              "development/blocks/block-sdk",
+              "development/blocks/authentication",
+              "development/blocks/webhooks",
+              "development/blocks/testing-blocks"
+            ]
+          },
+          {
+            "group": "Backend Development",
+            "pages": [
+              "development/backend/setup",
+              "development/backend/api-overview",
+              "development/backend/database-schema",
+              "development/backend/execution-engine",
+              "development/backend/testing"
+            ]
+          },
+          {
+            "group": "Frontend Development",
+            "pages": [
+              "development/frontend/setup",
+              "development/frontend/architecture",
+              "development/frontend/workflow-builder",
+              "development/frontend/components",
+              "development/frontend/testing"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing/guidelines",
+              "development/contributing/code-style",
+              "development/contributing/pull-requests",
+              "development/contributing/testing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Classic",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "classic/introduction",
+              "classic/getting-started"
+            ]
+          },
+          {
+            "group": "Forge",
+            "pages": [
+              "classic/forge/overview",
+              "classic/forge/quickstart",
+              "classic/forge/building-agents",
+              "classic/forge/agent-protocol"
+            ]
+          },
+          {
+            "group": "Benchmark",
+            "pages": [
+              "classic/benchmark/overview",
+              "classic/benchmark/running-tests",
+              "classic/benchmark/creating-challenges"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "classic/configuration/setup",
+              "classic/configuration/options",
+              "classic/configuration/plugins"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/agents",
+              "api/executions",
+              "api/blocks",
+              "api/integrations",
+              "api/marketplace"
+            ]
+          },
+          {
+            "group": "WebSocket API",
+            "pages": [
+              "api/websocket/overview",
+              "api/websocket/connection",
+              "api/websocket/events"
+            ]
+          },
+          {
+            "group": "Block Reference",
+            "pages": [
+              "api/blocks/basic",
+              "api/blocks/ai",
+              "api/blocks/data-manipulation",
+              "api/blocks/integrations"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Visual workflow builder with drag-and-drop interface",
+    "Block-based integration system with 30+ pre-built integrations",
+    "Agent marketplace for sharing and discovering workflows",
+    "Self-hosted and cloud deployment options",
+    "Continuous agent execution with webhook triggers",
+    "OAuth and API key authentication for integrations",
+    "Real-time execution monitoring and analytics",
+    "Python and TypeScript SDK for custom block development"
+  ],
+  "publicApiSurface": [
+    "REST API for agent management (create, update, delete, execute)",
+    "WebSocket API for real-time execution updates",
+    "Block SDK for creating custom integrations",
+    "Agent execution API with input/output handling",
+    "Marketplace API for publishing and discovering agents",
+    "Integration management API for OAuth and API keys",
+    "Webhook endpoints for external triggers",
+    "User authentication and authorization API"
+  ]
+}
